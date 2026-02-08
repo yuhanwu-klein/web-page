@@ -1,0 +1,180 @@
+  html {
+      font-size: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+  }
+
+  body {
+      background-color: black;
+      margin: 0;
+
+  }
+
+  /*text setting*/
+  h1 {
+      color: rgb(0, 0, 0);
+      padding-left: 1em;
+      text-align: center;
+      font-family: "Times New Roman", Times, serif;
+  }
+
+  h2 {
+      margin: 2em 0em 1em 2em;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      color: rgb(255, 255, 255);
+  }
+
+  h3 {
+      padding-left: 1.5em;
+      color: rgb(2, 2, 151);
+  }
+
+  h4 {
+      color: rgb(3, 3, 180);
+      padding-left: 2em;
+  }
+
+  p {
+      padding-left: 2em;
+      padding-right: 2em;
+  }
+
+  ul {
+      padding-left: 4em;
+  }
+
+  /*image setting*/
+
+
+  .top {
+      display: flex;
+      justify-content: flex-end;
+      padding: 2em;
+      text-align: right;
+  }
+
+  /* design page hero image setting */
+  .lajola img {
+      width: 100%;
+      height: 80%;
+      filter: brightness(60%);
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards;
+  }
+
+  .lajola {
+      position: relative;
+      width: 100%;
+  }
+
+
+  .lajola .top {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+  }
+
+  .top {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+
+  }
+
+  .lajola .top a {
+      color: white;
+      text-decoration: none;
+      letter-spacing: 1px;
+      font-size: 14px;
+      text-transform: uppercase;
+      padding: 0px 20px;
+      transition: all 0.3s ease;
+  }
+
+  @keyframes fadeIn {
+      from {
+          opacity: 0;
+      }
+
+      to {
+          opacity: 1;
+      }
+  }
+
+  .lajola nav a:hover {
+      color: rgb(165, 233, 255);
+      transform: scale(1.1);
+  }
+
+  /* design page hero text setting */
+  .hero {
+      position: absolute;
+      bottom: 180px;
+      color: white;
+      font-size: 30px;
+      letter-spacing: 2px;
+      text-align: right;
+
+  }
+
+  .hero {
+      width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid white;
+      animation: typing 3s steps(30, end) forwards,
+          blink 0.8s step-end infinite;
+  }
+
+  @keyframes typing {
+      from {
+          width: 0;
+      }
+
+      to {
+          width: 53ch;
+      }
+  }
+
+  @keyframes hideCursor {
+      to {
+          border-right: none;
+      }
+  }
+
+  /* design page description setting */
+  .Design-description {
+      color: aliceblue;
+      margin-left: 1em;
+  }
+
+  .video-wrapper {
+      padding: 2em;
+      background-color: rgba(255, 255, 255, 0.906);
+      position: relative;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2em;
+
+  }
+
+
+  .link-to-media {
+      color: rgb(69, 69, 240);
+      display: flex;
+      justify-content: flex-end;
+      margin: 2em;
+  }
+
+  .link-to-media a {
+      color: rgb(69, 69, 240);
+      text-decoration: none;
+      font-size: 16px;
+      transition: all 0.3s ease;
+  }
+
+  .video-wrapper .Design-description {
+      color: black;
+      display: flex;
+      justify-content: flex-start;
+      ;
+  }
